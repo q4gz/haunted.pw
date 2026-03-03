@@ -8,15 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^1.0.2",
-    "bcrypt": "^6.0.0",
     "next": "latest",
-    "next-auth": "^4.24.13",
-    "pg": "^8.19.0",
     "react": "latest",
     "react-dom": "latest"
-  },
-  "devDependencies": {
-    "dotenv": "^17.3.1"
   }
 }
